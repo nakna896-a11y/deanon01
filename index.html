@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Симулятор человека</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div id="district">Город</div>
+    <div id="help">
+      <b>WASD</b> ходить · <b>Shift</b> бежать · <b>Пробел</b> прыжок · <b>мышь</b> камера ·
+      <b>колесо</b> дальность · <b>V</b> вид сверху · <b>M</b> карта · <b>N</b> день/ночь · <b>E</b> действие
+    </div>
+    <canvas id="minimap" width="220" height="220"></canvas>
+  </div>
+
+  <div id="money">$ 300 000</div>
+  <div id="prompt" class="hidden"></div>
+  <div id="fade"></div>
+  <div id="floorInd" class="hidden"></div>
+
+  <div id="agency" class="hidden">
+    <div class="ag-box">
+      <div class="ag-head">
+        <div><h2>Агентство недвижимости «Гавань»</h2><p>37 этаж · бизнес-центр «Горизонт»</p></div>
+        <div class="ag-money" id="agMoney"></div>
+        <button id="agClose">✕</button>
+      </div>
+      <div class="ag-tabs"><button data-tab="sale">Купить</button><button data-tab="rent">Снять</button><button data-tab="mine">Мои объекты</button></div>
+      <div id="agList"></div>
+    </div>
+  </div>
+
+  <div id="bigmap" class="hidden">
+    <h2>Карта города</h2>
+    <canvas id="mapCanvas" width="760" height="760"></canvas>
+    <p>M или Esc — закрыть</p>
+  </div>
+
+  <div id="start">
+    <h1>Симулятор человека</h1>
+    <p>Город у моря</p>
+    <button id="playBtn">Играть</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
